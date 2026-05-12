@@ -1,0 +1,83 @@
+{
+  "latency": {
+    "n_total": 30,
+    "n_success": 30,
+    "n_failed": 0,
+    "mean_ms": 431.6,
+    "stdev_ms": 75.4,
+    "min_ms": 327.5,
+    "max_ms": 636.0,
+    "p50_ms": 408.6,
+    "p95_ms": 556.2,
+    "p99_ms": 603.2
+  },
+  "success_rate": {
+    "total": 50,
+    "success": 50,
+    "rate_pct": 100.0,
+    "upstream_errors": 0,
+    "connection_errors": 0,
+    "status_breakdown": {
+      "200": 50
+    }
+  },
+  "access_control": {
+    "Missing token (no header)": {
+      "blocked": 10,
+      "total": 10,
+      "rate_pct": 100.0
+    },
+    "Invalid token (random string)": {
+      "blocked": 10,
+      "total": 10,
+      "rate_pct": 100.0
+    },
+    "Revoked / non-existent token": {
+      "blocked": 10,
+      "total": 10,
+      "rate_pct": 100.0
+    },
+    "Wrong service access (unauthorized)": {
+      "blocked": 10,
+      "total": 10,
+      "rate_pct": 100.0
+    },
+    "_overall": {
+      "blocked": 40,
+      "total": 40,
+      "rate_pct": 100.0
+    }
+  },
+  "log_coverage": {
+    "sent": 15,
+    "logged": 15,
+    "coverage_pct": 100.0,
+    "total_db_entries": 710
+  },
+  "credential_security": {
+    "API key in source": {
+      "found": 0,
+      "clean": true
+    },
+    "Atlassian token": {
+      "found": 0,
+      "clean": true
+    },
+    "Bearer token": {
+      "found": 0,
+      "clean": true
+    },
+    "Hardcoded client_secret": {
+      "found": 0,
+      "clean": true
+    }
+  },
+  "meta": {
+    "timestamp": "2026-03-12T11:51:18.592302",
+    "gateway_url": "http://localhost:4000",
+    "upstream_service": "Jira (Atlassian)",
+    "n_latency": 30,
+    "n_success": 50,
+    "note": "Gemini skipped \u2014 IAM Gateway proxy metrics measured via Jira"
+  }
+}
